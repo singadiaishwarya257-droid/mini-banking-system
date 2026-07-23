@@ -1,0 +1,19 @@
+{
+  "name": "mini-banking-system",
+  "version": "1.0.0",
+  "description": "Mini Banking Management System built with Node.js, Express.js, MySQL, HTML, CSS, and Bootstrap",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.0",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.1",
+    "mysql2": "^3.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

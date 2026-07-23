@@ -1,0 +1,69 @@
+{
+  "info": {
+    "name": "Mini Banking API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}"},
+        "url": {"raw": "http://localhost:3000/login", "host": ["http://localhost:3000"], "path": ["login"]}
+      }
+    },
+    {
+      "name": "Get Customers",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:3000/customers", "host": ["http://localhost:3000"], "path": ["customers"]}}
+    },
+    {
+      "name": "Create Customer",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"full_name\": \"Neha Singh\",\n  \"mobile\": \"9999999999\",\n  \"email\": \"neha@example.com\",\n  \"address\": \"Pune\"\n}"},
+        "url": {"raw": "http://localhost:3000/customers", "host": ["http://localhost:3000"], "path": ["customers"]}
+      }
+    },
+    {
+      "name": "Get Accounts",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:3000/accounts", "host": ["http://localhost:3000"], "path": ["accounts"]}}
+    },
+    {
+      "name": "Create Account",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"customer_id\": 1,\n  \"account_type\": \"Savings\",\n  \"opening_balance\": 5000\n}"},
+        "url": {"raw": "http://localhost:3000/accounts", "host": ["http://localhost:3000"], "path": ["accounts"]}
+      }
+    },
+    {
+      "name": "Deposit",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"account_id\": 1,\n  \"amount\": 2000,\n  \"description\": \"Salary\"\n}"},
+        "url": {"raw": "http://localhost:3000/deposit", "host": ["http://localhost:3000"], "path": ["deposit"]}
+      }
+    },
+    {
+      "name": "Withdraw",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"account_id\": 1,\n  \"amount\": 1000,\n  \"description\": \"Bill Payment\"\n}"},
+        "url": {"raw": "http://localhost:3000/withdraw", "host": ["http://localhost:3000"], "path": ["withdraw"]}
+      }
+    },
+    {
+      "name": "Get Transactions",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:3000/transactions", "host": ["http://localhost:3000"], "path": ["transactions"]}}
+    },
+    {
+      "name": "Dashboard",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:3000/dashboard", "host": ["http://localhost:3000"], "path": ["dashboard"]}}
+    }
+  ]
+}
